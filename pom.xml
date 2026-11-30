@@ -58,7 +58,7 @@
         <!-- M10.5: the weekly vulnerability scan (.github/workflows/dependency-check.yml). -->
         <dependency-check-maven.version>13.0.0</dependency-check-maven.version>
         <!-- M11.7 OpenAPI spec and Swagger UI. The 3.x line is the one built for Spring Boot 4. -->
-        <springdoc.version>3.2.0</springdoc.version>
+        <springdoc.version>3.2.1</springdoc.version>
     </properties>
     <dependencyManagement>
         <dependencies>

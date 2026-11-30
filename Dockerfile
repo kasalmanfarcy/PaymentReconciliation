@@ -9,7 +9,7 @@
 # Dependabot's docker ecosystem proposes the bumps (.github/dependabot.yml).
 
 # ---- build stage ------------------------------------------------------------------------------
-FROM eclipse-temurin:25.0.5_8-jdk-alpine@sha256:c7c3d0bdf7f2bbc5a05a6712ed334d198360105634ea9adf76fca94f381b1e3f AS build
+FROM eclipse-temurin:27.0.1.1_4-jdk-alpine@sha256:3ce6707ba035480069ff65d12265a8806d74fe9fd761987d183dd86362def451 AS build
 WORKDIR /workspace
 
 # Dependencies first: this layer is reused until pom.xml (or the wrapper) changes, so a code change
@@ -32,7 +32,7 @@ RUN java -Djarmode=tools -jar app.jar extract --layers --launcher --destination 
 # ---- runtime stage ----------------------------------------------------------------------------
 # JRE only, on Alpine: no compiler, no Maven, no source, and a much smaller OS than Ubuntu (fewer
 # packages to patch). Busybox's wget serves the HEALTHCHECK, so no curl is installed.
-FROM eclipse-temurin:25.0.5_8-jre-alpine@sha256:e1898fd6a11fc965a994d8ace186fd3585aeb636cf8f05f47a723fcfee0b0918 AS runtime
+FROM eclipse-temurin:27.0.1.1_4-jre-alpine@sha256:51f686a5322c0b762dff27e8e94b4b6582d7e71321d3a23b1f3c53b4078aabc5 AS runtime
 
 LABEL org.opencontainers.image.title="reconflow" \
       org.opencontainers.image.description="ReconFlow payment reconciliation (api, worker and migrate roles)" \

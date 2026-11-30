@@ -54,7 +54,7 @@
         <!-- M6.19 property tests. 1.10.x is the line that runs on the JUnit Platform Boot 4 ships. -->
         <jqwik.version>1.10.2</jqwik.version>
         <!-- M10.4 request rate limits (token buckets). Not managed by Boot. -->
-        <bucket4j.version>8.22.0</bucket4j.version>
+        <bucket4j.version>8.23.0</bucket4j.version>
         <!-- M10.5: the weekly vulnerability scan (.github/workflows/dependency-check.yml). -->
         <dependency-check-maven.version>13.0.0</dependency-check-maven.version>
         <!-- M11.7 OpenAPI spec and Swagger UI. The 3.x line is the one built for Spring Boot 4. -->
